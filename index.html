@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shravya Indla | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body> 
+    
+  <!-- Header Section -->
+  <header class="hero">
+    <div class="container">
+      <!-- Profile Image on the Left -->
+      <div class="profile-img-container">
+        <img src="profile-img.jpg" alt="Profile Picture" class="profile-img">
+      </div> 
+  
+      <!-- Text Content -->
+      <div class="text-content">
+        <h1 class="fade-in">Hi, I'm <span>Shravya Indla</span></h1>
+        <p class="tagline fade-in delay"> Aspiring  Software Developer passionate about clean code and smart solutions.</p>
+        <pre class="code-animation fade-in delay2">&lt;code&gt; Hello World! &lt;/code&gt;</pre>
+        <a href="#contact" class="cta-button fade-in delay3">Get In Touch</a>
+        <a href="resume_shravya.pdf" class="resume-button fade-in delay4" download>
+          📄 Download Resume
+        </a>
+        
+      </div>
+    </div>
+    
+
+  </header>
+  
+  <!-- Sidebar Navigation -->
+<nav class="sidebar-nav">
+    <ul>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Work Experience</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I'm Shravya Indla, a passionate Software Developer with a strong foundation in Java, Python, and web technologies like HTML, CSS, and JavaScript. I enjoy building responsive websites and intelligent systems using modern frameworks like React and Node.js. I believe in continuous learning and love solving real-world problems through code.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">Java</div>
+      <div class="skill">Python</div>
+      <div class="skill">HTML/CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">Git/GitHub</div>
+      <div class="skill">SQL</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>MythoVision</h3>
+        <p>Interactive website for kids to explore Indian mythology (Ramayanam, Mahabharatham) with games and quizzes.</p>
+        <span>Python, Django, HTML</span>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive portfolio using HTML, CSS, and JavaScript.</p>
+        <span>Frontend Development</span>
+      </div>
+      <div class="project-card">
+        <h3>Nutrition Analyser</h3>
+        <p>Calorie‑tracking app with a clean UI and nutrition database.</p>
+        <span>Flutter</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Section -->
+  <section id="work-experience" class="section">
+    <h2>Work Experience</h2>
+    <div class="work-experience-grid">
+      <div class="work-experience-card">
+        <h3>AI/ML Intern @ Eduskills AICTE</h3>
+        <span class="duration">6 weeks</span>
+        <p>Built ML models with Python & TensorFlow.</p>
+      </div>
+      <div class="work-experience-card">
+        <h3>Android Dev Intern @ Eduskills AICTE</h3>
+        <span class="duration">6 weeks</span>
+        <p>Developed Android apps and improved UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="achievements-section py-16 px-4 fade-in">
+    <h3 class="text-3xl font-bold text-center mb-10">Achievements</h3>
+    <div class="achievements-list-container">
+      <ul class="achievements-list max-w-xl mx-auto list-inside space-y-3 text-lg">
+        <li class="achievement-item fade-item">EPAM Nirman Scholar</li>
+        <li class="achievement-item fade-item">Smart India Hackathon 2023 &amp; 2024 (Participation)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+<section id="education" class="education-section">
+  <h2 class="section-title">🎓 Education</h2>
+  <div class="education-container">
+    <div class="edu-card">
+      <h3>B.Tech in Information Technology</h3>
+      <p>VJIT Engineering College</p>
+      <span class="year">2022 - 2026</span>
+    </div>
+    <div class="edu-card">
+      <h3>Intermediate</h3>
+      <p>GJC College</p>
+      <span class="year">2020- 2022 | Score: 911</span>
+    </div>
+    <div class="edu-card">
+      <h3>SSC</h3>
+      <p>ZPHS School</p>
+      <span class="year">2020 | GPA: 9.8</span>
+    </div>
+  </div>
+</section>
+<!-- Certifications Section -->
+<section id="certifications" class="certifications-section">
+  <h2 class="section-title">📜 Certifications</h2>
+  <div class="certification-container">
+    <div class="cert-card">C Programming</div>
+    <div class="cert-card">C++</div>
+    <div class="cert-card">Python</div>
+    <div class="cert-card">Web Development</div>
+    <div class="cert-card">Java</div>
+  </div>
+</section>
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Submit</button>
+  </form>
+  <section class="socials">
+    <a href="mailto:indlashravya375@gmail.com" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" width="40" height="40">
+    </a>
+    <a href="https://github.com/Shravya123456789" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub" width="40" height="40">
+    </a>
+    <a href="https://www.linkedin.com/in/shravya-indla-920891259/" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" width="40" height="40">
+    </a>
+
+  </section>
+</section>
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2025 Shravya Indla. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
